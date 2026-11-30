@@ -8,6 +8,18 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.4.0](https://github.com/GoogleCloudPlatform/terraform-google-firestore/compare/v0.3.0...v0.4.0) (2026-11-30)
+
+
+### Features
+
+* **deps:** Update Terraform google to v8 ([#33](https://github.com/GoogleCloudPlatform/terraform-google-firestore/issues/33)) ([be90def](https://github.com/GoogleCloudPlatform/terraform-google-firestore/commit/be90def2c223c86ed9f4612d6313692f5da59791))
+
+
+### Bug Fixes
+
+* populate null defaultValue in firestore blueprint metadata ([#34](https://github.com/GoogleCloudPlatform/terraform-google-firestore/issues/34)) ([50d170b](https://github.com/GoogleCloudPlatform/terraform-google-firestore/commit/50d170b9ebfcda01554b0ee968e46c93a54adff6))
+
 ## [0.3.0](https://github.com/GoogleCloudPlatform/terraform-google-firestore/compare/v0.2.2...v0.3.0) (2026-06-17)
 
 
